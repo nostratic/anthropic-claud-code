@@ -59,6 +59,17 @@ Editor code lives in `components/mindmap/` (UI) and `lib/mindmap/` (data model, 
 - **AI**: Anthropic Claude API
 - **Styling**: Tailwind CSS
 
+## Try it in your browser (GitHub Codespaces)
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/nostratic/anthropic-claud-code?ref=claude/upbeat-bell-xe1zmg)
+
+1. Click the button above (or **Code → Codespaces → Create codespace** on GitHub).
+2. Wait for setup to finish (it installs dependencies, creates `.env` and the database, then starts the app).
+3. The app opens on port 3000. If it doesn't, open the **Ports** tab and click the globe icon next to port 3000.
+4. Register an account, then click **Mind Maps** in the top bar.
+
+Stop the codespace when you're done (github.com/codespaces) to save your free monthly hours.
+
 ## Quick Start
 
 ```bash
